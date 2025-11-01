@@ -1,4 +1,4 @@
-# Temporary Email Service (Hackathon-ready)
+# Temporary Email Service: diSPOSa
 
 This repository contains a minimal end-to-end Temporary Email Service (like 10MinuteMail).
 
@@ -77,3 +77,6 @@ Next steps / improvements
 - Add Mailgun signature verification
 - Add optional inbox naming, attachments, HTML rendering
 - Add docker-compose for Redis + backend + frontend
+
+Backend Link: https://disposa.onrender.com
+Redis Link:  https://cloud.redis.io/
